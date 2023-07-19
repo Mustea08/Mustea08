@@ -3,9 +3,9 @@
 - 🌱 I’m currently learning Front-end development and web design
 - 💞️ I’m looking to collaborate on working with a team and individual
 - 📫 How to reach me through email and WhatsApp.
- <ul style="list-style: circle; margin-left: 5px;">
+ <ul style="list-style-type: circle; margin-left: 10px;">
    <li><a href="mailto:mustafa.mohamed2021b@gmail.com" >mustafa.mohamed2021b@gmail.com </a></li>
-   <li><a href="wa.me/+201220667462" >Whatsapp</a></li>
+   <li><a href="https//wa.me/+201220667462" >Whatsapp</a></li>
  </ul>
 <!---
 Mustea08/Mustea08 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
