@@ -5,7 +5,7 @@
 - 📫 How to reach me through email and WhatsApp.
  <ul style="list-style-type: circle; margin-left: 10px;">
    <li><a href="mailto:mustafa.mohamed2021b@gmail.com" >mustafa.mohamed2021b@gmail.com </a></li>
-   <li><a href="https//wa.me/+201220667462" >Whatsapp</a></li>
+   <li><a href="https://wa.me/+201220667462" >Whatsapp</a></li>
  </ul>
 <!---
 Mustea08/Mustea08 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
