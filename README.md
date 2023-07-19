@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Front-end development and web design
 - 💞️ I’m looking to collaborate on working with a team and individual
 - 📫 How to reach me through email and WhatsApp.
- <ul>
+ <ul style="list-style: circle; margin-left: 5px;">
    <li><a href="mailto:mustafa.mohamed2021b@gmail.com" >mustafa.mohamed2021b@gmail.com </a></li>
    <li><a href="wa.me/+201220667462" >Whatsapp</a></li>
  </ul>
