@@ -59,7 +59,7 @@ I’m a **Software Engineer** with 3 years of experience crafting responsive web
 
 ### ✨ Featured Work
 
-- **[Meglis](https://meglis.vercel.app)** — Full web application built and deployed on Vercel with **Firebase Authentication** and Google Sign-In.
+- **[dev-events](https://devo-events.vercel.app)** — Developer events platform for discovering and exploring upcoming tech conferences, meetups, and community events.
 - **Noury Mobile App** — Contributed to production iOS & Android features, resolved version fragmentation with OTA updates, and helped earn a **Bronze "Best of Functionality"** recognition.
 
 ---
@@ -67,10 +67,11 @@ I’m a **Software Engineer** with 3 years of experience crafting responsive web
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Mustea08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Mustafa's GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustea08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=Mustea08&theme=tokyonight&hide_border=true&background=0D1117" alt="Mustafa's GitHub Streak" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:1e293b&height=90&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer" width="100%" alt="Footer" />
 </div>
